@@ -1,0 +1,19 @@
+# --- Android/Flutter ---
+/mobile_app/.dart_tool/
+/mobile_app/build/
+/mobile_app/.env
+/mobile_app/android/app/src/main/res/drawable-*/*.png
+
+# --- Python Server ---
+/Server/venv/
+/Server/__pycache__/
+/Server/*.py[cod]
+
+# --- Project Specific (Captured Data) ---
+/Server/captured_data/
+/Server/dns_history.txt
+
+# --- OS Specific ---
+.DS_Store
+.idea/
+.vscode/
